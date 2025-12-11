@@ -1,0 +1,277 @@
+<!DOCTYPE html> <!-- Struktur dasar HTML -->
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" /> <!-- Format karakter -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Responsive -->
+  <title>Portofolio</title> <!-- Judul tab -->
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Framework CSS utama -->
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /> <!-- Animasi scroll -->
+
+  <style>
+    body {
+      background: #f8fafc;
+      /* Warna background */
+    }
+
+    .nav-active {
+      background: #0f172a;
+      /* Warna nav aktif */
+      color: white !important;
+    }
+
+    .card-skill {
+      background: rgba(255, 255, 255, 0.8);
+      /* Glass effect */
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 20px;
+      border: 1px solid #eef2f7;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Typing Effect Cursor */
+    #typingText::after {
+      content: "|";
+      /* Garis cursor */
+      animation: blink 0.7s infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body class="text-gray-700">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="fixed top-0 w-full backdrop-blur bg-white/70 shadow-sm z-50"> <!-- Navbar tetap -->
+    <div class="max-w-6xl mx-auto flex items-center gap-6 py-4 px-6">
+      <a href="#home" class="menu nav-active px-4 py-2 rounded-full">Home</a> <!-- Link -->
+      <a href="#about" class="menu px-4 py-2 rounded-full">About</a>
+      <a href="#skills" class="menu px-4 py-2 rounded-full">Skills</a>
+      <a href="#projects" class="menu px-4 py-2 rounded-full">Projects</a>
+      <a href="#Contact" class="menu px-4 py-2 rounded-full">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="max-w-6xl mx-auto flex flex-col md:flex-row items-center pt-36 gap-10 px-6">
+    <div data-aos="fade-right" class="flex-1"> <!-- Animasi masuk -->
+
+      <span class="bg-green-100 text-green-600 px-4 py-1 rounded-full text-sm">Student</span> <!-- Badge -->
+
+      <h1 class="text-5xl font-extrabold mt-4">Hi, I'm
+        <span class="text-blue-700">Alan</span>
+      </h1>
+
+      <!-- 🔥 TYPING EFFECT -->
+      <h2 id="typingText" class="text-2xl font-semibold text-blue-600 mt-2"></h2> <!-- Tempat teks akan mengetik -->
+
+      <p class="mt-4 text-gray-600">
+        Aku adalah seorang developer pemula yang sedang membangun jalan menuju masa depan teknologi.
+      </p>
+
+      <div class="mt-6 flex gap-4">
+        <button class="bg-gray-900 text-white px-6 py-3 rounded-xl font-medium">View Projects →</button>
+        <button class="border border-gray-900 px-6 py-3 rounded-xl font-medium">Let's Connect ✉</button>
+      </div>
+    </div>
+
+    <div data-aos="fade-left" class="flex-1 flex justify-center"> <!-- Bagian Foto -->
+      <img src="c:\Users\alanm\OneDrive\Gambar\Screenshot\Cuplikan layar 2025-12-08 210446.png"
+        class="rounded-3xl shadow-xl w-72 h-72 object-cover" /> <!-- Gambar -->
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-28 max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold" data-aos="fade-up">About Me</h2>
+
+    <div class="flex flex-col md:flex-row mt-12 gap-6">
+
+      <img src="c:\Users\alanm\OneDrive\Gambar\Screenshot\Cuplikan layar 2025-12-08 210553.png"
+        class="rounded-3xl shadow-xl w-72 h-72 object-cover" /> <!-- Foto About -->
+
+      <div class="flex-1 space-y-4 text-left" data-aos="fade-left">
+        <h3 class="text-2xl font-bold">hello world👋</h3>
+        <p>
+          Aku adalah seorang pelajar dari SMK IT Assyifa yang sedang belajar IT.
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 mt-6">
+          <div class="card-skill">📌 Alanmfza</div>
+          <div class="card-skill">☎️ 081280853067</div>
+          <div class="card-skill">📍 Tangerang</div>
+          <div class="card-skill">✉ alanmifza@gmail.com</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SKILLS SECTION ================= -->
+  <section id="skills" class="py-28 max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold" data-aos="fade-up">Skills</h2>
+    <p class="mt-2" data-aos="fade-up">Skill yang saya sudah pelajari</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 mt-10">
+      <div class="card-skill" data-aos="zoom-in">Python</div>
+      <div class="card-skill" data-aos="zoom-in">HTML</div>
+      <div class="card-skill" data-aos="zoom-in">CSS</div>
+      <div class="card-skill" data-aos="zoom-in">JavaScript</div>
+      <div class="card-skill" data-aos="zoom-in">Bootstrap</div>
+      <div class="card-skill" data-aos="zoom-in">TailwindCSS</div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECT SECTION ================= -->
+  <section id="projects" class="py-28 max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold" data-aos="fade-up"> Projects</h2>
+    <div class="mt-12 flex justify-center" data-aos="fade-up">
+      <div class="w-full md:w-1/2 bg-white p-5 rounded-3xl shadow-lg"> <img
+          src="c:\Users\alanm\OneDrive\Gambar\Screenshot\Cuplikan layar 2025-10-31 205900.png"
+          class="rounded-2xl mb-4" />
+        <h3 class="text-xl font-semibold text-left">Project 1</h3>
+        <p class="text-gray-600 text-left">Ini adalah web pembelajaran Html</p>0
+      </div>
+      <div class="w-full md:w-1/2 bg-white p-5 rounded-3xl shadow-lg"> <img
+          src="c:\Users\alanm\OneDrive\Gambar\Screenshot\Cuplikan layar 2025-10-31 210420.png"
+          class="rounded-2xl mb-4" />
+        <h3 class="text-xl font-semibold text-left">Project 2</h3>
+        <p class="text-gray-600 text-left">Ini adalah web pembelajaran Css</p>
+      </div>
+      <div class="w-full md:w-1/2 bg-white p-5 rounded-3xl shadow-lg"> <img
+          src="c:\Users\alanm\OneDrive\Gambar\Screenshot\Cuplikan layar 2025-12-03 075741.png"
+          class="rounded-2xl mb-4" />
+        <h3 class="text-xl font-semibold text-left">Project 3</h3>
+        <p class="text-gray-600 text-left">Demo web portofolio</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="Contact" class="py-28 max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center" data-aos="fade-up">Contact</h2>
+
+    <form class="mt-10 bg-white p-6 rounded-3xl shadow-md space-y-4" data-aos="zoom-in">
+      <input type="text" placeholder="Your name" class="w-full border px-4 py-3 rounded-xl"> <!-- Input -->
+      <textarea placeholder="Your message..." class="w-full border px-4 py-3 rounded-xl"></textarea> <!-- Pesan -->
+      <button type="button" class="bg-gray-900 text-white px-6 py-3 rounded-xl">Submit</button>
+    </form>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-bgHero text-gray-900 py-16">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-2xl font-bold">Alanmfza</h3>
+        <p class="font-semibold text-lg">Contact me</p>
+        <p class="mt-3">alanmifzaibrahim1504@gmail.com</p>
+        <p>Tangerang, Indonesia</p>
+      </div>
+
+      <!-- Category -->
+      <div>
+        <p class="font-semibold text-lg">Article Category</p>
+        <ul class="mt-3 space-y-2">
+          <li>Programming</li>
+          <li>Technology</li>
+          <li>Life Style</li>
+        </ul>
+      </div>
+
+      <!-- Navigation -->
+      <div>
+        <p class="font-semibold text-lg">Navigation</p>
+        <ul class="mt-3 space-y-2">
+          <li>Home</li>
+          <li>About me</li>
+          <li>Project</li>
+          <li>Skills</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div>
+        <p class="font-semibold text-lg">Resources</p>
+        <ul class="mt-3 space-y-2">
+          <li>Blog</li>
+          <li>Contact</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="border-t border-gray-300 mt-10 pt-5 text-center text-sm">
+      <p>Crafted with care by Alan. © 2025</p>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPT AOS ================= -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init({ duration: 700 }); <!-- Mengaktifkan animasi scroll -->
+  </script>
+
+  <!-- ================= NAVBAR ACTIVE SCRIPT ================= -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const menu = document.querySelectorAll(".menu");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach((sec) => {
+        if (window.scrollY >= sec.offsetTop - 200) current = sec.id;
+      });
+      menu.forEach(a => {
+        a.classList.remove("nav-active");
+        if (a.getAttribute("href") === "#" + current) {
+          a.classList.add("nav-active");
+        }
+      });
+    });
+  </script>
+
+  <!-- ================= TYPING EFFECT ================= -->
+  <script>
+    const textArray = ["Student", "Web Developer"]; <!-- Text yang akan diketik -->
+
+    let typingIndex = 0;
+    let charIndex = 0;
+    const typingTextEl = document.getElementById("typingText");
+
+    function typeEffect() {
+      let currentText = textArray[typingIndex];
+      typingTextEl.textContent = currentText.slice(0, charIndex++);
+
+      if (charIndex <= currentText.length) {
+        setTimeout(typeEffect, 100);
+      } else {
+        setTimeout(() => {
+          charIndex = 0;
+          typingIndex = (typingIndex + 1) % textArray.length;
+          typeEffect();
+        }, 1500);
+      }
+    }
+    typeEffect();
+  </script>
+
+</body>
+
+</html>
